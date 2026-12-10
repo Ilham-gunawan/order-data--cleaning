@@ -50,9 +50,12 @@ Keep `data_pesanan_kotor.csv` in the same folder as the scripts.
 
 ## Project Structure
 ```
+├── LICENSE
 ├── README.md
 ├── data_pesanan_kotor.csv
 ├── code.py
 ├── validate.py
 └── Sales_Report_Cleaned.xlsx
 ```
+## License
+MIT License. See the `LICENSE` file for details.
