@@ -1,4 +1,4 @@
-# Project Portofolio Data Cleaning & Anonymization (Dummy Data)
+# Order Data Cleaning & Anonymization (Dummy Data)
 
 A practice project that cleans a messy raw order dataset with Python and pandas, anonymizes personal data, and exports a clean Excel report.
 
