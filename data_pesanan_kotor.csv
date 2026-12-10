@@ -1,0 +1,159 @@
+order_id,customer_name,email,phone,city,order_date,product,category,quantity,price,payment_method,status
+ORD-0085,Rana Pratama,,+62 812-0000-0001,Medan,2026-06-07,Keyboard,Aksesoris,1,350000,Kartu Kredit,dikirim
+ORD-0142,oki saputra,oki.saputra@example.com,081200000002,Jakarta,"July 23, 2026",Mouse,Aksesoris,4,150000,TRANSFER BANK,Dibatalkan
+ORD-0001,Sari Wijaya,sari.wijaya@example.com,081200000003,Bandung,2026-05-21,Laptop,Elektronik,0,7500000,Transfer,Dikirim
+ORD-0007,Fajar Nugroho,fajar.nugroho@example.com,081200000004,Bandung,"March 25, 2026",Flashdisk,Aksesoris,3,90000,Transfer,Dikirim
+ORD-0075,Vina Kusuma,vina.kusuma@example.com,081200000005,Yogyakarta,2026-04-09,Keyboard,Aksesoris,-2,350000,E-Wallet,Selesai
+ORD-0134,  Tono Hidayat ,tono.hidayat@example.com,081200000006,Surabaya,2026-04-03,Laptop,Elektronik,3,7500000,Transfer,Selesai
+ORD-0125,Yuni Kusuma,yuni.kusuma@example.com,,Medan,,Monitor,Elektronik,4,2200000,Kartu Kredit,Dikirim
+ORD-0146,Wawan Santoso,wawan.santoso@example.com,081200000007,Semarang,2026-09-19,Mouse,Aksesoris,5,150000,COD,Dibatalkan
+ORD-0088,  Fajar Rahma ,fajar.rahma@example.com,+62 812-0000-0008,Surabaya,2026-03-31,Laptop,Elektronik,2,7500000,Kartu Kredit,Dikirim
+ORD-0080,Budi Kusuma,budi.kusumaexample.com,+62 812-0000-0009,,2026-04-26,Printer,Elektronik,3,1800000,Kartu Kredit,Dibatalkan
+ORD-0128,Yuni Wijaya,yuni.wijaya@example.com,081200000010,Surabaya,2026-08-09,Headset,Aksesoris,,450000,Kartu Kredit,dibatalkan
+ORD-0046,Hana Rahma,hana.rahma@example.com,081200000011,Medan,2026-03-05,Flashdisk,Aksesoris,3,90000,COD,Selesai
+ORD-0077,Raysa Pratama,raysa.pratama@example.com,081200000012,Jakarta,2026-03-06,Monitor,Elektronik,1,2200000,E-Wallet,Dibatalkan
+ORD-0060,Putri Rahma,putri.rahma@example.com,081200000013, Bandung ,2026-02-12,Laptop,Elektronik,4,7500000,COD,Selesai
+ORD-0003,Dedi Kusuma,dedi.kusuma@example.com,081200000014,Bandung,2026-04-23,Printer,Elektronik,4,1800000,E-Wallet,Dibatalkan
+ORD-0044,Rudi Lestari,rudi.lestari@example.com,081200000015,Semarang,2026-06-10,Flashdisk,Aksesoris,2,90000,E-Wallet,Selesai
+ORD-0081,Putri Rahma,putri.rahma@example.com,081200000016,Yogyakarta,2026-02-20,Laptop,Elektronik,1,7500000,COD,Selesai
+ORD-0053,Ani Nugroho,ani.nugroho@example.com,081200000017,Semarang,2026-08-15,Flashdisk,Aksesoris,4,90000,COD,Dikirim
+ORD-0022,  Yuni Nugroho ,yuni.nugroho@example.com,+62 812-0000-0018,Yogyakarta,08/04/2026,Printer,Elektronik,4,1800000,ewallet,Dibatalkan
+ORD-0099,yuni lestari,,081200000019,Semarang,2026-03-19,Printer,Elektronik,5,1800000,E-Wallet,selesai
+ORD-0118,Kiki Hidayat,kiki.hidayat@example.com,081200000020,Medan,2026-07-09,Laptop,Elektronik,2,,E-Wallet,Selesai
+ORD-0017,,maya.wijaya@example.com,081200000021,Semarang,2026-03-07,Keyboard,Aksesoris,2,,E-Wallet,Dikirim
+ORD-0014,,hana.wijaya@example.com,081200000022,Jakarta,11/08/2026,Monitor,Elektronik,3,2200000,COD,Dikirim
+ORD-0059,Hana Lestari,hana.lestari@example.com,081200000023,Semarang,2026-08-28,Keyboard,Aksesoris,5,350000,Transfer,Dibatalkan
+ORD-0130,  rana wijaya ,rana.wijaya@example.com,081200000024,semarang,2026-02-19,Printer,Elektronik,5,1800000,e-wallet,Dikirim
+ORD-0019,Lina Wijaya,lina.wijaya@example.com,081200000025,Jakarta,2026-04-26,Headset,Aksesoris,5,450000,COD,Dikirim
+ORD-0049,citra wijaya,citra.wijaya@example.com,081200000026,Jakarta,2026-09-21,Monitor,Elektronik,2,2200000,E-Wallet,selesai
+ORD-0082,Citra Kusuma,citra.kusuma@example.com,081200000027,Medan,2026-03-22,Mouse,Aksesoris,5,150000,Kartu Kredit,Dibatalkan
+ORD-0025,Lina Kusuma,,081200000028,Medan,2026-01-26,Mouse,Aksesoris,4,150000,Kartu Kredit,Selesai
+ORD-0150,Rana Hidayat,,081200000029,Surabaya,20/08/2026,Webcam,Aksesoris,3,400000,Transfer,Dikirim
+ORD-0035,Tono Hidayat,tono.hidayat@example.com,081200000030,Jakarta,2026-05-09,Webcam,Aksesoris,4,400000,E-Wallet,Selesai
+ORD-0120,Tono Putri,tono.putri@example.com,081200000031,Bandung,"January 26, 2026",Laptop,Elektronik,2,7500000,COD,Selesai
+ORD-0107,Kiki Hidayat,kiki.hidayat@example.com,081200000032,Bandung,2026-06-04,Webcam,Aksesoris,4,400000,e-wallet,Dikirim
+ORD-0052,Wawan Lestari,wawan.lestari@example.com,081200000033,Semarang,01/04/2026,Headset,Aksesoris,2,450000,Transfer,Dibatalkan
+ORD-0065,Ilham Hidayat,,081200000034,Semarang,23/07/2026,Printer,Elektronik,2,1800000,TRANSFER BANK,Dikirim
+ORD-0093,Ani Hidayat,ani.hidayat@example.com,+62 812-0000-0035,Yogyakarta,2026-09-06,Webcam,Aksesoris,5,400000,Cod ,Dikirim
+ORD-0069,Eka Wijaya,eka.wijaya@example.com,081200000036,Jakarta,2026-08-19,Monitor,Elektronik,4,2200000,E-Wallet,Selesai
+ORD-0135,  Ani Rahma ,ani.rahma@example.com,+62 812-0000-0037,yogyakarta,2026-02-05,Printer,Elektronik,5,1800000,cod,Dibatalkan
+ORD-0111,Hana Lestari,hana.lestari@example.com,081200000038,Semarang,2026-04-13,Keyboard,Aksesoris,5,350000,E-Wallet,Selesai
+ORD-0054,Maya Nugroho,maya.nugroho@example.com,081200000039,Medan,"May 7, 2026",Monitor,Elektronik,1,2200000,E-Wallet,Selesai
+ORD-0042,Dedi Lestari,dedi.lestari@example.com,081200000040,SURABAYA,23/05/2026,Flashdisk,Aksesoris,3,90000,Kartu Kredit,Dikirim
+ORD-0133,Indra Wijaya,indra.wijaya@example.com,081200000041,Semarang,26/04/2026,Monitor,Elektronik,5,2200000,Transfer,Dikirim
+ORD-0144,Yuni Rahma,yuni.rahma@example.com,+62 812-0000-0042,Jakarta,2026-07-05,Webcam,Aksesoris,2,400000,kartu kredit,Dikirim
+ORD-0126,Budi Nugroho,budi.nugroho@example.com,081200000043,Surabaya,2026-02-07,Webcam,Aksesoris,5,400000,COD,Selesai
+ORD-0103,Umar Hidayat,umar.hidayat@example.com,081200000044,Surabaya,2026-01-24,Laptop,Elektronik,3,7500000,Kartu Kredit,selesai
+ORD-0117,Vina Kusuma,vina.kusuma@example.com,081200000045,Yogyakarta,21/03/2026,Printer,Elektronik,1,1800000,Kartu Kredit,Dikirim
+ORD-0119,tono saputra,tono.saputra@example.com,081200000046,,,Flashdisk,Aksesoris,1,90000,Kartu Kredit,Selesai
+ORD-0006,Dedi Wijaya,dedi.wijaya@example.com,081200000047,Jakarta,2026-04-27,Laptop,Elektronik,2,7500000,transfer,Dibatalkan
+ORD-0040,Vina Saputra,vina.saputra@example.com,,yogyakarta,2026-05-08,Printer,Elektronik,1,1800000,Kartu Kredit,Selesai
+ORD-0061,Fajar Lestari,fajar.lestari@example.com,081200000048, Surabaya ,2026-04-19,Flashdisk,Aksesoris,4,Rp 90.000,E-Wallet,Dibatalkan
+ORD-0055,Fajar Saputra,fajar.saputra@example.com,+62 812-0000-0049,Bandung,2026-02-11,Flashdisk,Aksesoris,4,90000,COD,Dikirim
+ORD-0030,Putri Rahma,putri.rahma@example.com,081200000050,Bandung,2026-05-14,Flashdisk,Aksesoris,3,90000,Kartu Kredit,Selesai
+ORD-0056,Dedi Wijaya,dedi.wijaya@example.com,081200000051,Jakarta,2026-07-28,Printer,Elektronik,2,Rp 1.800.000,Kartu Kredit,Dibatalkan
+ORD-0086,,,081200000052,Medan,2026-09-14,Monitor,Elektronik,1,Rp 2.200.000,Transfer,Dibatalkan
+ORD-0102,Sari Nugroho,sari.nugroho@example.com,081200000053,Jakarta,2026-02-05,Laptop,Elektronik,1,7500000,Kartu Kredit,Selesai
+ORD-0097,Gita Hidayat,gita.hidayat@example.com,+62 812-0000-0054,surabaya,2026-03-18,Webcam,Aksesoris,5,400000,Kartu Kredit,Dibatalkan
+ORD-0002,Kiki Pratama,kiki.pratama@example.com,081200000055,Semarang,2026-02-17,Laptop,Elektronik,5,Rp 7.500.000,Transfer,Dikirim
+ORD-0101,Yuni Hidayat,yuni.hidayatexample.com,081200000056,Surabaya,2026-07-23,Flashdisk,Aksesoris,5,90000,Kartu Kredit,Dibatalkan
+ORD-0062,Fajar Wijaya,fajar.wijaya@example.com,081200000057, Bandung ,2026-01-10,Webcam,Aksesoris,,,TRANSFER BANK,Selesai
+ORD-0096,,lina.kusuma@example.com,081200000058,Medan,16/07/2026,Keyboard,Aksesoris,3,350000,e-wallet,Selesai
+ORD-0109,Wawan Putri,wawan.putri@example.com,+62 812-0000-0059,Semarang,2026-04-23,Flashdisk,Aksesoris,3,Rp 90.000,COD,Dikirim
+ORD-0105,,tono.putri@example.com,081200000060,Yogyakarta,"March 15, 2026",Webcam,Aksesoris,3,400000,Kartu Kredit,Dibatalkan
+ORD-0013,Joko Rahma,joko.rahma@example.com,081200000061,Yogyakarta,,Webcam,Aksesoris,1,,E-Wallet,dikirim
+ORD-0124,Rana Nugroho,rana.nugroho@example.com,081200000062,Semarang,05/07/2026,Webcam,Aksesoris,2,400000,Transfer,Dikirim
+ORD-0029,Rudi Wijaya,rudi.wijaya@example.com,081200000063,Semarang,"July 26, 2026",Headset,Aksesoris,1,,Kartu Kredit,Dikirim
+ORD-0066,Wawan Hidayat,wawan.hidayat@example.com,081200000064,Semarang,2026-01-22,Mouse,Aksesoris,3,Rp 150.000,Transfer,Dibatalkan
+ORD-0106,Tono Pratama,tono.pratama@example.com,081200000065,MEDAN,2026-05-28,Webcam,Aksesoris,3,400000,E-Wallet,Dikirim
+ORD-0116,GITA NUGROHO,gita.nugroho@example.com,081200000066,Medan,19/02/2026,Mouse,Aksesoris,4,150000,E-Wallet,Dikirim
+ORD-0095,Ani Nugroho,ani.nugroho@example.com,081200000067,,2026-09-18,Monitor,Elektronik,4,2200000,Kartu Kredit,selesai
+ORD-0039,KIKI RAHMA,,081200000068,Bandung,2026-05-02,Keyboard,Aksesoris,4,Rp 350.000,Transfer,Selesai
+ORD-0038,Yuni Pratama,yuni.pratama@example.com,081200000069,Yogyakarta,18/04/2026,Flashdisk,Aksesoris,1,Rp 90.000,E-Wallet,Dikirim
+ORD-0070,Maya Putri,maya.putri@example.com,081200000070,Semarang,13/05/2026,Flashdisk,Aksesoris,3,90000,Transfer,dikirim
+ORD-0139,Tono Rahma,tono.rahma@example.com,081200000071,jakarta,2026-09-27,Webcam,Aksesoris,2,400000,Credit Card,Dikirim
+ORD-0127,Ani Hidayat,ani.hidayat@example.com,081200000072,Medan,,Flashdisk,Aksesoris,5,90000,Kartu Kredit,Selesai
+ORD-0045,  Umar Lestari ,umar.lestari@example.com,081200000073,Surabaya,"September 24, 2026",Laptop,Elektronik,4,7500000,TRANSFER BANK,Dikirim
+ORD-0136,Kiki Nugroho,kiki.nugroho@example.com,081200000074,Yogyakarta,22/03/2026,Flashdisk,Aksesoris,3,Rp 90.000,transfer,Selesai
+ORD-0012,Wawan Pratama,wawan.pratama@example.com,081200000075,YOGYAKARTA,2026-03-20,Mouse,Aksesoris,4,150000,transfer,Dibatalkan
+ORD-0109,Wawan Putri,wawan.putri@example.com,+62 812-0000-0059,Semarang,2026-04-23,Flashdisk,Aksesoris,3,Rp 90.000,COD,Dikirim
+ORD-0023,Kiki Nugroho,kiki.nugroho@example.com,081200000076,Yogyakarta,2026-02-20,Laptop,Elektronik,3,7500000,Transfer,Selesai
+ORD-0089,Maya Wijaya,maya.wijaya@example.com,081200000077,Surabaya,2026-06-28,Webcam,Aksesoris,1,400000,COD,Dibatalkan
+ORD-0147,indra santoso,indra.santoso@example.com,081200000078,,2026-02-22,Headset,Aksesoris,2,450000,cod,Dikirim
+ORD-0108,Gita Hidayat,gita.hidayat@example.com,081200000079,Semarang,22/07/2026,Laptop,Elektronik,1,,Kartu Kredit,Dibatalkan
+ORD-0092,Dedi Kusuma,dedi.kusuma@example.com,081200000080,Jakarta,2026-09-13,Flashdisk,Aksesoris,2,90000,ewallet,dikirim
+ORD-0026,Joko Pratama,joko.pratama@example.com,081200000081,medan,2026-07-14,Keyboard,Aksesoris,3,350000,Kartu Kredit,Dikirim
+ORD-0063,Eka Putri,eka.putri@example.com,081200000082,Medan,2026-03-20,Laptop,Elektronik,1,7500000,COD,Dibatalkan
+ORD-0131,Budi Lestari,budi.lestari@example.com,+62 812-0000-0083,Surabaya,2026-08-05,Flashdisk,Aksesoris,5,90000,E-Wallet,Dibatalkan
+ORD-0149,rana nugroho,rana.nugroho@example.com,081200000084,Semarang,2026-06-05,Webcam,Aksesoris,1,400000,E-Wallet,Dikirim
+ORD-0028,Hana Pratama,hana.pratama@example.com,081200000085,Semarang,2026-09-02,Laptop,Elektronik,1,7500000,COD,Selesai
+ORD-0143,Putri Lestari,,081200000086,Medan,2026-08-02,Printer,Elektronik,1,1800000,E-Wallet,Selesai
+ORD-0141,Budi Pratama,budi.pratama@example.com,081200000087,Medan,2026-08-09,Webcam,Aksesoris,5,Rp 400.000,COD,Dikirim
+ORD-0034,Fajar Wijaya,fajar.wijayaexample.com,081200000088,semarang,2026-03-21,Mouse,Aksesoris,2,150000,E-Wallet,Selesai
+ORD-0016,BUDI SAPUTRA,budi.saputra@example.com,081200000089,Semarang,2026-05-03,Monitor,Elektronik,1,2200000,Transfer,Dikirim
+ORD-0072,Yuni Pratama,yuni.pratama@example.com,081200000090,Yogyakarta,2026-05-31,Mouse,Aksesoris,2,150000,E-Wallet,Dikirim
+ORD-0121,Wawan Kusuma,wawan.kusuma@example.com,081200000091,,2026-04-21,Headset,Aksesoris,5,Rp 450.000,transfer,Dibatalkan
+ORD-0067,Maya Wijaya,maya.wijaya@example.com,081200000092,Yogyakarta,2026-07-05,Printer,Elektronik,2,1800000,Kartu Kredit,Selesai
+ORD-0064,  Umar Hidayat ,umar.hidayat@example.com,081200000093,Bandung,2026-03-27,Flashdisk,Aksesoris,3,90000,Transfer,Dikirim
+ORD-0024,dedi putri,dedi.putri@example.com,+62 812-0000-0094,Surabaya,13/03/2026,Webcam,Aksesoris,4,400000,COD,Selesai
+ORD-0095,Ani Nugroho,ani.nugroho@example.com,081200000067,,2026-09-18,Monitor,Elektronik,4,2200000,Kartu Kredit,selesai
+ORD-0004,Ani Putri,ani.putri@example.com,081200000095,Jakarta,"February 22, 2026",Flashdisk,Aksesoris,3,90000,E-Wallet,Dikirim
+ORD-0138,Lina Lestari,lina.lestari@example.com,081200000096,Medan,2026-04-21,Monitor,Elektronik,,2200000,E-Wallet,Dikirim
+ORD-0032,Oki Putri,oki.putri@example.com,081200000097,Jakarta,09/03/2026,Monitor,Elektronik,2,Rp 2.200.000,E-Wallet,dibatalkan
+ORD-0036,Ilham Saputra,ilham.saputra@example.com,,Semarang,15/05/2026,Keyboard,Aksesoris,1,Rp 350.000,Transfer,Selesai
+ORD-0128,Yuni Wijaya,yuni.wijaya@example.com,081200000010,Surabaya,2026-08-09,Headset,Aksesoris,,450000,Kartu Kredit,dibatalkan
+ORD-0133,Indra Wijaya,indra.wijaya@example.com,081200000041,Semarang,26/04/2026,Monitor,Elektronik,5,2200000,Transfer,Dikirim
+ORD-0051,Kiki Rahma,kiki.rahma@example.com,081200000098,Bandung,"July 16, 2026",Headset,Aksesoris,2,450000,Transfer,Selesai
+ORD-0122,ANI SANTOSO,ani.santoso@example.com,081200000099,Bandung,31/03/2026,Monitor,Elektronik,1,2200000,E-Wallet,Selesai
+ORD-0068,Vina Kusuma,vina.kusuma@example.com,081200000100,Yogyakarta,2026-09-05,Monitor,Elektronik,5,2200000,E-Wallet,Dibatalkan
+ORD-0018,Rudi Lestari,rudi.lestari@example.com,081200000101,Medan,2026-04-13,Headset,Aksesoris,3,450000,Credit Card,Dikirim
+ORD-0074,Umar Nugroho,umar.nugroho@example.com,081200000102,Jakarta,2026-06-06,Monitor,Elektronik,2,Rp 2.200.000,E-Wallet,selesai
+ORD-0010,Putri Saputra,putri.saputra@example.com,081200000103,surabaya,2026-09-13,Headset,Aksesoris,2,Rp 450.000,COD,Dikirim
+ORD-0098,Hana Putri,hana.putri@example.com,081200000104,Jakarta,16/07/2026,Headset,Aksesoris,3,450000,Kartu Kredit,Dikirim
+ORD-0057,Wawan Rahma,wawan.rahma@example.com,081200000105,Surabaya,2026-07-14,Laptop,Elektronik,3,7500000,Kartu Kredit,Dibatalkan
+ORD-0145,Joko Kusuma,joko.kusuma@example.com,081200000106,Yogyakarta,22/07/2026,Mouse,Aksesoris,3,150000,COD,Dibatalkan
+ORD-0048,Yuni Rahma,yuni.rahma@example.com,081200000107,Yogyakarta,"August 27, 2026",Flashdisk,Aksesoris,2,90000,Credit Card,dikirim
+ORD-0058,Oki Kusuma,oki.kusuma@example.com,,Medan,"September 7, 2026",Headset,Aksesoris,4,450000,Transfer,Dibatalkan
+ORD-0087,,vina.saputra@example.com,081200000108,yogyakarta,2026-01-14,Monitor,Elektronik,5,2200000,Transfer,dikirim
+ORD-0137,Ani Santoso,ani.santoso@example.com,081200000109, Yogyakarta ,2026-02-11,Laptop,Elektronik,4,7500000,Kartu Kredit,Dikirim
+ORD-0078,Maya Nugroho,maya.nugroho@example.com,081200000110,Surabaya,2026-04-05,Flashdisk,Aksesoris,4,Rp 90.000,Transfer,Selesai
+ORD-0005,Fajar Pratama,fajar.pratama@example.com,+62 812-0000-0111,Semarang,2026-03-05,Webcam,Aksesoris,,Rp 400.000,ewallet,Dikirim
+ORD-0073,,,081200000112, Yogyakarta ,29/09/2026,Webcam,Aksesoris,5,400000,E-Wallet,Dibatalkan
+ORD-0050,Yuni Putri,yuni.putri@example.com,,,"January 13, 2026",Keyboard,Aksesoris,5,350000,Transfer,Dibatalkan
+ORD-0123,Putri Saputra,putri.saputra@example.com,081200000113,Bandung,2026-03-31,Laptop,Elektronik,4,7500000,Transfer,Dikirim
+ORD-0021,Eka Hidayat,,081200000114,Yogyakarta,2026-04-20,Webcam,Aksesoris,5,Rp 400.000,Kartu Kredit,Selesai
+ORD-0069,Eka Wijaya,eka.wijaya@example.com,081200000036,Jakarta,2026-08-19,Monitor,Elektronik,4,2200000,E-Wallet,Selesai
+ORD-0100,,lina.wijaya@example.com,081200000115,Medan,2026-01-08,Webcam,Aksesoris,2,400000,TRANSFER BANK,Dibatalkan
+ORD-0031,Tono Hidayat,tono.hidayat@example.com,081200000116,Jakarta,"June 11, 2026",Webcam,Aksesoris,4,400000,transfer,Selesai
+ORD-0129,VINA WIJAYA,vina.wijaya@example.com,081200000117,Bandung,07/08/2026,Flashdisk,Aksesoris,4,90000,Transfer,Selesai
+ORD-0033,Citra Nugroho,citra.nugroho@example.com,+62 812-0000-0118,Semarang,2026-09-28,Monitor,Elektronik,3,2200000,Transfer,Selesai
+ORD-0009,Hana Pratama,hana.pratama@example.com,081200000119,Medan,2026-01-17,Headset,Aksesoris,3,450000,Transfer,Selesai
+ORD-0113,  Tono Lestari ,tono.lestari@example.com,081200000120,,2026-02-16,Flashdisk,Aksesoris,3,90000,Transfer,dibatalkan
+ORD-0037,Umar Santoso,umar.santosoexample.com,081200000121,Bandung,2026-07-09,Laptop,Elektronik,,7500000,E-Wallet,Dibatalkan
+ORD-0008,Sari Santoso,sari.santoso@example.com,081200000122,Surabaya,2026-03-25,Headset,Aksesoris,5,450000,COD,Dikirim
+ORD-0041,  Maya Putri ,maya.putri@example.com,081200000123,Bandung,,Headset,Aksesoris,2,450000,Transfer,Dikirim
+ORD-0132,Budi Rahma,budi.rahma@example.com,081200000124,Bandung,2026-03-21,Headset,Aksesoris,,450000,E-Wallet,Dikirim
+ORD-0094,  Citra Hidayat ,citra.hidayat@example.com,081200000125, Jakarta ,2026-07-28,Laptop,Elektronik,4,7500000,Transfer,Dikirim
+ORD-0104,Eka Kusuma,eka.kusuma@example.com,081200000126,Jakarta,2026-04-03,Printer,Elektronik,5,1800000,Kartu Kredit,Dikirim
+ORD-0020,Eka Pratama,eka.pratama@example.com,,Jakarta,2026-01-31,Mouse,Aksesoris,3,150000,Transfer,Dikirim
+ORD-0015,Budi Hidayat,budi.hidayat@example.com,081200000127,Semarang,2026-03-20,Headset,Aksesoris,3,450000,Kartu Kredit,Selesai
+ORD-0071,Dedi Wijaya,dedi.wijaya@example.com,081200000128,Yogyakarta,2026-07-28,Headset,Aksesoris,4,450000,Kartu Kredit,Dibatalkan
+ORD-0112,Fajar Nugroho,fajar.nugroho@example.com,081200000129,Medan,23/06/2026,Monitor,Elektronik,1,2200000,COD,selesai
+ORD-0091,Hana Wijaya,hana.wijaya@example.com,081200000130,Semarang,2026-09-21,Printer,Elektronik,4,1800000,kartu kredit,Selesai
+ORD-0011,  oki kusuma ,oki.kusuma@example.com,081200000131,Bandung,"August 8, 2026",Monitor,Elektronik,2,2200000,Kartu Kredit,Selesai
+ORD-0148,Rana Santoso,rana.santoso@example.com,081200000132,Yogyakarta,2026-08-26,Webcam,Aksesoris,,400000,COD,Dibatalkan
+ORD-0090,Kiki Nugroho,kiki.nugrohoexample.com,081200000133,Medan,2026-07-25,Monitor,Elektronik,1,2200000,E-Wallet,Dibatalkan
+ORD-0114,Indra Hidayat,indra.hidayat@example.com,081200000134, Jakarta ,"July 10, 2026",Printer,Elektronik,5,1800000,E-Wallet,Dikirim
+ORD-0043,Oki Saputra,oki.saputra@example.com,081200000135,SEMARANG,2026-03-01,Laptop,Elektronik,3,7500000,Transfer,Selesai
+ORD-0110,Budi Pratama,budi.pratama@example.com,081200000136,Surabaya,2026-08-14,Monitor,Elektronik,999,2200000,Transfer,Dibatalkan
+ORD-0115,Eka Wijaya,eka.wijaya@example.com,081200000137, Jakarta ,2026-06-04,Webcam,Aksesoris,2,Rp 400.000,Transfer,Selesai
+ORD-0079,Joko Nugroho,joko.nugroho@example.com,081200000138,Semarang,2026-01-28,Mouse,Aksesoris,3,150000,Transfer,Selesai
+ORD-0111,Hana Lestari,hana.lestari@example.com,081200000038,Semarang,2026-04-13,Keyboard,Aksesoris,5,350000,E-Wallet,Selesai
+ORD-0084,Putri Putri,putri.putri@example.com,081200000139,Yogyakarta,2026-02-28,Printer,Elektronik,2,1800000,E-Wallet,Selesai
+ORD-0021,Eka Hidayat,,081200000114,Yogyakarta,2026-04-20,Webcam,Aksesoris,5,Rp 400.000,Kartu Kredit,Selesai
+ORD-0027,  Vina Kusuma ,vina.kusuma@example.com,081200000140,Bandung,21/03/2026,Webcam,Aksesoris,1,400000,Transfer,Dikirim
+ORD-0083,RAYSA PUTRI,raysa.putri@example.com,081200000141,Yogyakarta,2026-05-25,Monitor,Elektronik,2,2200000,E-Wallet,Dikirim
+ORD-0076,Dedi Hidayat,dedi.hidayat@example.com,081200000142,jakarta,2026-07-04,Headset,Aksesoris,5,450000,COD,Dibatalkan
+ORD-0140,Raysa Pratama,raysa.pratama@example.com,081200000143,Bandung,2026-06-04,Headset,Aksesoris,3,450000,e-wallet,Dibatalkan
+ORD-0047,Kiki Lestari,kiki.lestari@example.com,+62 812-0000-0144,SURABAYA,2026-06-04,Keyboard,Aksesoris,3,350000,COD,Dibatalkan
+ORD-0022,  Yuni Nugroho ,yuni.nugroho@example.com,+62 812-0000-0018,Yogyakarta,08/04/2026,Printer,Elektronik,4,1800000,ewallet,Dibatalkan
