@@ -57,5 +57,7 @@ Keep `data_pesanan_kotor.csv` in the same folder as the scripts.
 ├── validate.py
 └── Sales_Report_Cleaned.xlsx
 ```
-## License
-MIT License. See the `LICENSE` file for details.
+## Copyright
+Copyright (c) 2026 Ilham Gunawan. All Rights Reserved.
+This repository is shared for portofolio showcase purposes only. Copying, modifying, or redistributing any part of this codebase without explicit permission is prohibited.
+
