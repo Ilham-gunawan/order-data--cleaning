@@ -1,3 +1,9 @@
+# Copyright (c) 2026 Ilham Gunawan. All Rights Reserved. 
+# This code is provided solely for portfolio evaluation purposes.
+# Unauthorized copying, modification, distribution, or use of this code is strictly prohibited.
+# Provided "AS IS", without warranty of any kind, express or implied. for any damages arising from its use.
+
+
 import pandas as pd
 import numpy as np
 from pathlib import Path
